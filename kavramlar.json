@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "İnsanların okuduğu alan adlarını sunucuların kullandığı IP adreslerine çeviren dağılmış isimlendirme sistemidir. Tarayıcı bir adrese bağlanmadan önce ilgili sunucunun IP bilgisini bu sistem üzerinden bulur.",
+    "ornek": "Adres çubuğuna bir site adı yazdığında telefon rehberinden kişinin numarasına bakmak gibi arka planda DNS sorgusu yapılır."
+  },
+  {
+    "id": 2,
+    "terim": "Durum Kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun istemciden gelen HTTP isteğine verdiği yanıtın sonucunu gösteren üç haneli sayısal koddur. İsteğin başarılı olduğunu, yönlendirildiğini veya bir hata oluştuğunu belirtir.",
+    "ornek": "Sayfa sorunsuz açıldığında 200 kodu görülürken, olmayan bir sayfaya girildiğinde 404 hatası döner."
+  },
+  {
+    "id": 3,
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Bir yazılım projesine ait dosyaların ve bu dosyalarda yapılan tüm değişiklik geçmişinin tutulduğu çalışma alanıdır. Yerelde veya GitHub gibi platformlarda tutulabilir.",
+    "ornek": "Bir projenin tüm kod dosyalarının, sürüm geçmişiyle birlikte saklandığı ana klasör yapısıdır."
+  },
+  {
+    "id": 4,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Depodaki dosya değişikliklerinin bir mesaj eşliğinde kalıcı bir kayıt noktası olarak sürüm geçmişine işlenmesidir. Projede hangi adımda neyin değiştirildiğini takip etmeyi sağlar.",
+    "ornek": "Ödev dosyasına yeni bir bölüm ekledikten sonra 'kavramlar.json eklendi' notuyla değişiklik kaydı almaktır."
+  },
+  {
+    "id": 5,
+    "terim": "Semantik Etiket",
+    "ingilizce": "Semantic Tag",
+    "hafta": 5,
+    "tanim": "HTML belgesinde içeriğin yalnızca görünümünü değil, taşıdığı anlamı ve rolü de ifade eden etiketlerdir. Hem kodun okunabilirliğini hem erişilebilirliği artırır.",
+    "ornek": "Sayfa ana içeriğini <main> içine, gezinti bağlantılarını <nav> içine yerleştirmek semantik kullanımdır."
+  },
+  {
+    "id": 6,
+    "terim": "CSS Seçici",
+    "ingilizce": "CSS Selector",
+    "hafta": 5,
+    "tanim": "Stil kurallarının HTML belgesindeki hangi etiketlere, sınıflara veya kimliklere uygulanacağını belirleyen ifadedir. Hedeflenen elemanları hassas biçimde seçmeye yarar.",
+    "ornek": ".kart-baslik seçicisiyle yalnızca o sınıfa sahip başlıkların yazı rengini değiştirebilirsin."
+  },
+  {
+    "id": 7,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Elemanları tek bir eksende yatay veya dikey olarak hizalamayı, sıralamayı ve boşluk paylaştırmayı kolaylaştıran CSS yerleşim modelidir. Esnek arayüzler kurmayı hızlandırır.",
+    "ornek": "Bir menü çubuğundaki bağlantıları tek satırda yan yana dizip aralarına eşit boşluk bırakmak için kullanılır."
+  },
+  {
+    "id": 8,
+    "terim": "Duyarlı Tasarım",
+    "ingilizce": "Responsive Design",
+    "hafta": 6,
+    "tanim": "Web sayfasının telefon, tablet ve masaüstü gibi farklı ekran genişliklerine uyum sağlayarak düzgün görünmesi yaklaşımıdır. Her cihazda ayrı site yapmak yerine esnek düzen kurar.",
+    "ornek": "Bilgisayarda yan yana duran üç kartın telefonda alt alta sıralanması duyarlı tasarıma örnektir."
+  },
+  {
+    "id": 9,
+    "terim": "Medya Sorgusu",
+    "ingilizce": "Media Query",
+    "hafta": 6,
+    "tanim": "Ekran boyutu, yönelimi veya cihaz özelliği gibi koşullara bağlı olarak farklı CSS kurallarının devreye girmesini sağlayan yapıdır. Duyarlı tasarımın temel araçlarından biridir.",
+    "ornek": "Ekran genişliği 768 pikselin altına düştüğünde yan menüyü gizleyen kural bir medya sorgusudur."
+  },
+  {
+    "id": 10,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Sistemler arasında veri taşımak ve yapılandırılmış bilgi saklamak için kullanılan, insan tarafından da kolay okunabilen metin tabanlı veri formatıdır. Anahtar-değer çiftleri ve dizilerle çalışır.",
+    "ornek": "Sözlükteki her kavramın terim, hafta ve tanım bilgilerini standart bir listede tutmak için JSON kullanılır."
+  },
+  {
+    "id": 11,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Tarayıcıda JavaScript üzerinden ağ istekleri göndermeyi ve gelen yanıtları işlemeyi sağlayan modern arayüzdür. Genellikle sunucudan veya bir JSON dosyasından veri çekmek için kullanılır.",
+    "ornek": "Sayfa açıldığında kavramlar.json dosyasını okuyup ekrandaki listeyi oluşturan istektir."
+  },
+  {
+    "id": 12,
+    "terim": "Asenkron İstek",
+    "ingilizce": "Asynchronous Request",
+    "hafta": 7,
+    "tanim": "Sayfanın tamamının yenilenmesini beklemeden arka planda veri gönderip alma sürecidir. Kullanıcı arayüzünün donmasını önler ve daha akıcı bir deneyim sunar.",
+    "ornek": "Arama kutusuna kelime yazarken tüm sayfa yenilenmeden yalnızca eşleşen sonuçların güncellenmesidir."
+  },
+  {
+    "id": 13,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Arayüzün bağımsız, yeniden kullanılabilir ve kendi yapısına sahip parçasıdır. Büyük arayüzleri yönetilebilir bloklara bölmeyi sağlar.",
+    "ornek": "Sözlükteki her bir kavram kartını ayrı bir bileşen olarak tasarlayıp farklı verilerle tekrar kullanmaktır."
+  },
+  {
+    "id": 14,
+    "terim": "Durum",
+    "ingilizce": "State",
+    "hafta": 9,
+    "tanim": "Bir bileşenin veya uygulamanın zaman içinde kullanıcı etkileşimi ya da veri gelmesiyle değişebilen güncel verisidir. Durum değiştiğinde arayüzün ilgili kısmı güncellenir.",
+    "ornek": "Seçili hafta filtresinin 'Tümü'nden '7. Hafta'ya değişmesi uygulamadaki durum bilgisinin güncellenmesidir."
+  },
+  {
+    "id": 15,
+    "terim": "Tek Sayfa Uygulaması",
+    "ingilizce": "Single Page Application",
+    "hafta": 9,
+    "tanim": "İlk yüklemeden sonra sayfa geçişlerinde tüm HTML belgesini baştan yüklemek yerine içeriği dinamik olarak güncelleyen web uygulaması yaklaşımıdır. Daha hızlı geçiş hissi verir.",
+    "ornek": "Sözlükte farklı bir haftaya veya sekmesine tıklandığında tarayıcının sayfa yenilemeden içeriği değiştirmesidir."
+  }
+]
