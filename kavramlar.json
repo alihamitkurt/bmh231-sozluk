@@ -118,5 +118,85 @@
     "hafta": 9,
     "tanim": "İlk yüklemeden sonra sayfa geçişlerinde tüm HTML belgesini baştan yüklemek yerine içeriği dinamik olarak güncelleyen web uygulaması yaklaşımıdır. Daha hızlı geçiş hissi verir.",
     "ornek": "Sözlükte farklı bir haftaya veya sekmesine tıklandığında tarayıcının sayfa yenilemeden içeriği değiştirmesidir."
+  },
+  {
+    "id": 16,
+    "terim": "Sunucu Taraflı İşleme",
+    "ingilizce": "Server-Side Rendering (SSR)",
+    "hafta": 10,
+    "tanim": "Sayfa içeriğinin her istek geldiğinde sunucuda dinamik olarak oluşturulup hazır HTML halinde tarayıcıya gönderilmesi yöntemidir. Güncel veriye dayalı sayfaların ilk açılışta dolu gelmesini sağlar.",
+    "ornek": "Kullanıcı profil sayfasına girildiğinde güncel verilerin sunucuda HTML içine işlenip tarayıcıya gönderilmesi SSR yaklaşımıdır."
+  },
+  {
+    "id": 17,
+    "terim": "Statik Site Üretimi",
+    "ingilizce": "Static Site Generation (SSG)",
+    "hafta": 10,
+    "tanim": "HTML sayfalarının istek anında değil, uygulama derlenirken (build aşamasında) önceden üretilip hazır dosyalar olarak sunulması stratejisidir. Çok hızlı yüklenir ve önbelleklemesi kolaydır.",
+    "ornek": "İçeriği sık değişmeyen bir blog veya dokümantasyon sitesinin yayınlanmadan önce hazır HTML dosyalarına dönüştürülmesidir."
+  },
+  {
+    "id": 18,
+    "terim": "İstemci Taraflı İşleme",
+    "ingilizce": "Client-Side Rendering (CSR)",
+    "hafta": 10,
+    "tanim": "Tarayıcının önce temel bir iskelet HTML ve JavaScript dosyalarını indirip, sayfa içeriğini ve arayüzü JavaScript üzerinden tarayıcıda oluşturması yaklaşımıdır. Etkileşimli arayüzlerde sayfa içi geçişleri akıcı kılar.",
+    "ornek": "Sayfa açıldığında boş bir kök div gelip verilerin JavaScript ile çekildikten sonra kartların ekrana çizilmesidir."
+  },
+  {
+    "id": 19,
+    "terim": "Üst Çatı",
+    "ingilizce": "Meta-Framework",
+    "hafta": 10,
+    "tanim": "Bir UI kütüphanesinin üzerine kurularak yönlendirme (routing), farklı render stratejileri, veri çekme ve derleme optimizasyonları gibi hazır altyapılar sunan geliştirme çatısıdır.",
+    "ornek": "React üzerine kurulu Next.js kullanarak hem SSR hem SSG sayfaları tek projede yönetmek bir meta-framework kullanımıdır."
+  },
+  {
+    "id": 20,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "İstemci ve sunucu arasında HTTP protokolü ve standart yöntemler (GET, POST, PUT, DELETE) üzerinden durumsuz veri alışverişi yapılmasını sağlayan mimari yaklaşımdır. Genellikle JSON formatında veri taşır.",
+    "ornek": "Bir sözlük uygulamasında GET /kavramlar isteğiyle tüm kavramları çekmek ve POST /kavramlar ile yeni kayıt eklemek REST API örneğidir."
+  },
+  {
+    "id": 21,
+    "terim": "Ara Katman Yazılımı",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "Gelen HTTP isteğinin asıl rota işleyicisine ulaşmadan önce veya yanıt istemciye dönmeden önce araya girip kimlik doğrulama, loglama, hata yakalama gibi ortak işlemleri yürüten fonksiyondur.",
+    "ornek": "Korunan bir API endpoint'ine istek atıldığında önce token doğrulaması yapan ve geçerliyse isteği devam ettiren yapı middleware'dir."
+  },
+  {
+    "id": 22,
+    "terim": "Nesne-İlişkisel Eşleme",
+    "ingilizce": "Object-Relational Mapping (ORM)",
+    "hafta": 11,
+    "tanim": "İlişkisel veritabanındaki tablo ve satırları, uygulama dilindeki nesneler ve modellerle eşleştirerek veritabanı işlemlerini kod üzerinden daha güvenli ve okunaklı yapmayı sağlayan araçtır.",
+    "ornek": "Ham SQL sorguları yazmak yerine model üzerinden kullanıcı kaydı oluşturmak veya filtrelemek ORM kullanımına örnektir."
+  },
+  {
+    "id": 23,
+    "terim": "Kimlik Doğrulama",
+    "ingilizce": "Authentication",
+    "hafta": 11,
+    "tanim": "Sisteme erişmek isteyen kullanıcı veya istemcinin kimliğinin doğrulanması sürecidir. Kullanıcının iddia ettiği kişi olup olmadığını kontrol eder.",
+    "ornek": "Kullanıcının e-posta ve şifresini girerek sisteme giriş yapması kimlik doğrulama işlemidir."
+  },
+  {
+    "id": 24,
+    "terim": "CSS Grid",
+    "ingilizce": "CSS Grid Layout",
+    "hafta": 6,
+    "tanim": "Satır ve sütunlardan oluşan iki boyutlu bir yerleşim sistemi sunarak karmaşık sayfa ve kart düzenlerini esnek biçimde hizalamayı sağlayan CSS modülüdür.",
+    "ornek": "Geniş ekranda çok sütunlu görünen kavram kartlarının dar ekranda tek sütuna inmesini grid düzeniyle kurgulayabilirsin."
+  },
+  {
+    "id": 25,
+    "terim": "Erişilebilirlik",
+    "ingilizce": "Web Accessibility (a11y)",
+    "hafta": 5,
+    "tanim": "Web sitelerinin ve uygulamalarının ekran okuyucu kullananlar veya klavye ile gezinenler dahil tüm kullanıcılar tarafından algılanabilir, anlaşılabilir ve kullanılabilir olacak şekilde tasarlanmasıdır.",
+    "ornek": "Form alanlarına açık <label> bağlamak ve metin ile arka plan arasında yeterli renk kontrastı sağlamak erişilebilirliği artırır."
   }
 ]
