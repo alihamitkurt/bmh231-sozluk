@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BMH231 Kavram Sözlüğü - Ali Hamit Kurt</title>
   <link rel="stylesheet" href="stil.css">
+  <script src="betik.js" defer></script>
 </head>
 <body>
   <header>
@@ -19,61 +20,27 @@
       <input type="search" id="kavram-ara" name="kavram-ara" placeholder="Terim veya tanım yazın...">
     </div>
 
+    <div class="ek-kontroller">
+      <button type="button" id="tema-btn" aria-pressed="false">Koyu Tema</button>
+    </div>
+
     <div class="hafta-filtreleri" role="group" aria-label="Haftalara göre filtrele">
-      <button type="button">Tümü</button>
-      <button type="button">Hafta 3</button>
-      <button type="button">Hafta 4</button>
-      <button type="button">Hafta 5</button>
-      <button type="button">Hafta 6</button>
-      <button type="button">Hafta 7</button>
-      <button type="button">Hafta 9</button>
-      <button type="button">Hafta 10</button>
-      <button type="button">Hafta 11</button>
+      <button type="button" class="secili" data-hafta="Tümü">Tümü</button>
+      <button type="button" data-hafta="3">Hafta 3</button>
+      <button type="button" data-hafta="4">Hafta 4</button>
+      <button type="button" data-hafta="5">Hafta 5</button>
+      <button type="button" data-hafta="6">Hafta 6</button>
+      <button type="button" data-hafta="7">Hafta 7</button>
+      <button type="button" data-hafta="8">Hafta 8</button>
+      <button type="button" data-hafta="9">Hafta 9</button>
+      <button type="button" data-hafta="10">Hafta 10</button>
+      <button type="button" data-hafta="11">Hafta 11</button>
+      <button type="button" data-hafta="12">Hafta 12</button>
     </div>
   </section>
 
   <main class="kart-listesi">
-    <article class="kart">
-      <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
-      <p class="etiket">Hafta 3</p>
-      <p>İnsanların okuduğu alan adlarını sunucuların kullandığı IP adreslerine çeviren dağılmış isimlendirme sistemidir. Tarayıcı bir adrese bağlanmadan önce ilgili sunucunun IP bilgisini bu sistem üzerinden bulur.</p>
-      <p class="ornek"><strong>Örnek:</strong> Adres çubuğuna bir site adı yazdığında telefon rehberinden kişinin numarasına bakmak gibi arka planda DNS sorgusu yapılır.</p>
-    </article>
-
-    <article class="kart">
-      <h2>Semantik Etiket <span class="ingilizce">Semantic Tag</span></h2>
-      <p class="etiket">Hafta 5</p>
-      <p>HTML belgesinde içeriğin yalnızca görünümünü değil, taşıdığı anlamı ve rolü de ifade eden etiketlerdir. Hem kodun okunabilirliğini hem erişilebilirliği artırır.</p>
-      <p class="ornek"><strong>Örnek:</strong> Sayfa ana içeriğini &lt;main&gt; içine, gezinti bağlantılarını &lt;nav&gt; içine yerleştirmek semantik kullanımdır.</p>
-    </article>
-
-    <article class="kart">
-      <h2>Flexbox <span class="ingilizce">Flexible Box Layout</span></h2>
-      <p class="etiket">Hafta 5</p>
-      <p>Elemanları tek bir eksende yatay veya dikey olarak hizalamayı, sıralamayı ve boşluk paylaştırmayı kolaylaştıran CSS yerleşim modelidir. Esnek arayüzler kurmayı hızlandırır.</p>
-      <p class="ornek"><strong>Örnek:</strong> Bir menü çubuğundaki bağlantıları tek satırda yan yana dizip aralarına eşit boşluk bırakmak için kullanılır.</p>
-    </article>
-
-    <article class="kart">
-      <h2>Duyarlı Tasarım <span class="ingilizce">Responsive Design</span></h2>
-      <p class="etiket">Hafta 6</p>
-      <p>Web sayfasının telefon, tablet ve masaüstü gibi farklı ekran genişliklerine uyum sağlayarak düzgün görünmesi yaklaşımıdır. Her cihazda ayrı site yapmak yerine esnek düzen kurar.</p>
-      <p class="ornek"><strong>Örnek:</strong> Bilgisayarda yan yana duran üç kartın telefonda alt alta sıralanması duyarlı tasarıma örnektir.</p>
-    </article>
-
-    <article class="kart">
-      <h2>Statik Site Üretimi <span class="ingilizce">Static Site Generation (SSG)</span></h2>
-      <p class="etiket">Hafta 10</p>
-      <p>HTML sayfalarının istek anında değil, uygulama derlenirken (build aşamasında) önceden üretilip hazır dosyalar olarak sunulması stratejisidir. Çok hızlı yüklenir ve önbelleklemesi kolaydır.</p>
-      <p class="ornek"><strong>Örnek:</strong> İçeriği sık değişmeyen bir blog veya dokümantasyon sitesinin yayınlanmadan önce hazır HTML dosyalarına dönüştürülmesidir.</p>
-    </article>
-
-    <article class="kart">
-      <h2>REST API <span class="ingilizce">Representational State Transfer API</span></h2>
-      <p class="etiket">Hafta 11</p>
-      <p>İstemci ve sunucu arasında HTTP protokolü ve standart yöntemler (GET, POST, PUT, DELETE) üzerinden durumsuz veri alışverişi yapılmasını sağlayan mimari yaklaşımdır. Genellikle JSON formatında veri taşır.</p>
-      <p class="ornek"><strong>Örnek:</strong> Bir sözlük uygulamasında GET /kavramlar isteğiyle tüm kavramları çekmek ve POST /kavramlar ile yeni kayıt eklemek REST API örneğidir.</p>
-    </article>
+    <p id="durum-metni" class="durum-metni">Kavramlar yükleniyor...</p>
   </main>
 
   <footer>
