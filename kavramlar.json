@@ -198,5 +198,45 @@
     "hafta": 5,
     "tanim": "Web sitelerinin ve uygulamalarının ekran okuyucu kullananlar veya klavye ile gezinenler dahil tüm kullanıcılar tarafından algılanabilir, anlaşılabilir ve kullanılabilir olacak şekilde tasarlanmasıdır.",
     "ornek": "Form alanlarına açık <label> bağlamak ve metin ile arka plan arasında yeterli renk kontrastı sağlamak erişilebilirliği artırır."
+  },
+  {
+    "id": 26,
+    "terim": "Kökenler Arası Kaynak Paylaşımı",
+    "ingilizce": "CORS",
+    "hafta": 8,
+    "tanim": "Tarayıcıların farklı alan adı, protokol veya port kökene yapılan istekleri güvenlik gereği denetlemesini sağlayan HTTP başlık mekanizmasıdır.",
+    "ornek": "Farklı bir porttan çalışan ön yüzün API isteğinde Access-Control-Allow-Origin kontrolü yapılması."
+  },
+  {
+    "id": 27,
+    "terim": "Oturum ve Çerez",
+    "ingilizce": "Cookie & Session",
+    "hafta": 8,
+    "tanim": "Durumsuz HTTP protokolünde kullanıcı bilgisini tarayıcıda küçük anahtar-değer kayıtlarıyla veya sunucu tarafındaki oturum kimliğiyle izleme yöntemidir.",
+    "ornek": "Giriş yaptıktan sonra sayfa yenilense bile oturumun açık kalması."
+  },
+  {
+    "id": 28,
+    "terim": "Önbellekleme",
+    "ingilizce": "Caching",
+    "hafta": 12,
+    "tanim": "Sık kullanılan verilerin veya statik dosyaların tekrar ağdan indirilmeden geçici olarak saklanarak gecikmeyi azaltma tekniğidir.",
+    "ornek": "GitHub Pages güncellemesi sonrası tarayıcıda eski sürüm görünürse Ctrl+F5 ile zorla yenilemek."
+  },
+  {
+    "id": 29,
+    "terim": "Arama Motoru Optimizasyonu",
+    "ingilizce": "SEO",
+    "hafta": 12,
+    "tanim": "Sayfaların arama motorlarınca kolay taranması, dizinlenmesi ve ilgili sorgularda üst sıralarda yer alması için yapılan yapısal ve içeriksel iyileştirmelerdir.",
+    "ornek": "Anlamlı başlık etiketleri, meta açıklamaları ve sunucu taraflı hazır HTML çıktısı."
+  },
+  {
+    "id": 30,
+    "terim": "Belge Nesne Modeli",
+    "ingilizce": "DOM",
+    "hafta": 6,
+    "tanim": "HTML belgesinin tarayıcı tarafından ağaç yapısına dönüştürülmüş halidir; JavaScript ile düğüm oluşturma, güncelleme ve silme işlemlerine olanak tanır.",
+    "ornek": "document.createElement('article') ve textContent ile kartların çalışma zamanında eklenmesi."
   }
 ]
